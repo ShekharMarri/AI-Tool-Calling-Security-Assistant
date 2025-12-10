@@ -1,0 +1,48 @@
+{
+  "project_123": {
+    "project_id": "project_123",
+    "scan_date": "2025-12-10",
+    "sast_results": [
+      {
+        "id": "SAST-001",
+        "severity": "high",
+        "type": "SQL Injection",
+        "file": "login.py",
+        "line": 45,
+        "description": "Unsanitized user input in SQL query"
+      },
+      {
+        "id": "SAST-002",
+        "severity": "medium",
+        "type": "XSS",
+        "file": "dashboard.py",
+        "line": 89,
+        "description": "Unescaped output in HTML template"
+      }
+    ],
+    "dast_results": [
+      {
+        "id": "DAST-001",
+        "severity": "high",
+        "type": "Authentication Bypass",
+        "endpoint": "/api/admin",
+        "description": "Missing authentication check on admin endpoint"
+      }
+    ]
+  },
+  "project_456": {
+    "project_id": "project_456",
+    "scan_date": "2025-12-09",
+    "sast_results": [
+      {
+        "id": "SAST-003",
+        "severity": "critical",
+        "type": "Command Injection",
+        "file": "utils.py",
+        "line": 23,
+        "description": "User input passed to os.system without sanitization"
+      }
+    ],
+    "dast_results": []
+  }
+}

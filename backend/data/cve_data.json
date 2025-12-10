@@ -1,0 +1,29 @@
+{
+  "CVE-2024-12345": {
+    "cve_id": "CVE-2024-12345",
+    "description": "Remote code execution vulnerability in Apache Log4j 2.x",
+    "severity": "Critical",
+    "cvss_score": 10.0,
+    "published": "2024-01-15",
+    "affected_versions": "2.0-beta9 through 2.17.0",
+    "mitigation": "Upgrade to Log4j 2.17.1 or later"
+  },
+  "CVE-2024-67890": {
+    "cve_id": "CVE-2024-67890",
+    "description": "SQL injection in authentication module",
+    "severity": "High",
+    "cvss_score": 8.5,
+    "published": "2024-03-20",
+    "affected_versions": "All versions prior to 3.2.1",
+    "mitigation": "Update to version 3.2.1 and use parameterized queries"
+  },
+  "CVE-2023-11111": {
+    "cve_id": "CVE-2023-11111",
+    "description": "Cross-site scripting (XSS) vulnerability",
+    "severity": "Medium",
+    "cvss_score": 6.1,
+    "published": "2023-11-10",
+    "affected_versions": "1.0 through 2.5",
+    "mitigation": "Implement proper input sanitization and output encoding"
+  }
+}
